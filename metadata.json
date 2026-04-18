@@ -1,0 +1,6 @@
+{
+  "name": "FX Guru Web",
+  "description": "Professional movie special effects director. Add Hollywood-style FX to your videos.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": []
+}
